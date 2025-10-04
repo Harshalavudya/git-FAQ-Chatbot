@@ -1,0 +1,21 @@
+timestamp,user_text,matched_question,answer,similarity
+2025-10-03 17:00:35,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:00:44,what i asked,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.282
+2025-10-03 17:00:53,data set ?,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:01:53,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:02:01,nice,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:02:13,dataset?,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:03:15,python faq_chatbot.py,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 17:03:48,How long does shipping take?,How long does shipping take?,Standard shipping takes 3–5 business days; express is 1–2 days.,1.0
+2025-10-03 18:19:16,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 18:19:31,"& ""C:/Program Files/Python313/python.exe"" ""c:/Users/DELL/OneDrive/Desktop/FAQ Chatbot/faq_llm_bridge.py""",What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 18:19:40,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 18:19:46,ok,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-03 18:19:53,nice to meet u,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:01:48,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:01:59,nice to meet u,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:02:05,shipping,How long does shipping take?,Standard shipping takes 3–5 business days; express is 1–2 days.,0.3429
+2025-10-04 08:02:12,hii,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:02:18,"& ""C:/Program Files/Python313/python.exe"" ""c:/Users/DELL/OneDrive/Desktop/FAQ Chatbot/faq_llm_bridge.py""",What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:02:22,"& ""C:/Program Files/Python313/python.exe"" ""c:/Users/DELL/OneDrive/Desktop/FAQ Chatbot/faq_llm_bridge.py""",What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
+2025-10-04 08:02:36,hello,What is your return policy?,You can return items within 30 days if unused and in original packaging.,0.0
